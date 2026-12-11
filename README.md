@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Abdur Rahman 👋
 
-<!--
-**abdurrahmanbuilds/abdurrahmanbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO at [UBPMAX](https://ubpmax.com)**  
+📍 DHA Phase 4, Sector BB, Lahore, Pakistan
 
-Here are some ideas to get you started:
+I build reliable digital products and help businesses turn ideas into scalable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About UBPMAX
+
+UBPMAX is a software development company delivering modern, high-quality technology solutions, including:
+
+- Full-stack web application development
+- Mobile application development
+- Custom software development
+- AI and machine learning solutions
+- Business process automation
+- Technology consulting and product development
+
+🌐 **Website:** [ubpmax.com](https://ubpmax.com)
+
+## 💡 What I Work On
+
+- Building scalable web and mobile applications
+- Designing AI-powered tools and automation workflows
+- Developing custom software for startups and businesses
+- Turning complex requirements into practical digital solutions
+
+## 🛠️ Core Areas
+
+```text
+Web Development       Mobile Development       Custom Software
+AI Solutions          Automation               Product Development
+```
+
+## 🤝 Connect
+
+- Company: [UBPMAX](https://ubpmax.com)
+- GitHub: [@abdurrahmanbuilds](https://github.com/abdurrahmanbuilds)
+
+---
+
+Building better software. Creating practical solutions. Growing through technology.
