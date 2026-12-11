@@ -1,42 +1,44 @@
 # Hi, I'm Abdur Rahman 👋
 
-**Founder & CEO at [UBPMAX](https://ubpmax.com)**  
-📍 DHA Phase 4, Sector BB, Lahore, Pakistan
+**Founder at [UBPMAX](https://ubpmax.com) | Software Developer | AI & Automation**
 
-I build reliable digital products and help businesses turn ideas into scalable software solutions.
+I build practical digital products and technology solutions that help businesses work smarter, serve customers better, and grow.
 
-## 🚀 About UBPMAX
+## About Me
 
-UBPMAX is a software development company delivering modern, high-quality technology solutions, including:
+I'm interested in building useful software, web and mobile applications, AI-powered systems, and business automations. I enjoy turning real-world problems into clear, reliable digital solutions.
 
-- Full-stack web application development
-- Mobile application development
-- Custom software development
-- AI and machine learning solutions
-- Business process automation
-- Technology consulting and product development
+- Founder at **[UBPMAX](https://ubpmax.com)**
+- Based in Lahore, Pakistan
+- Focused on software development, AI, automation, and digital products
+
+## What I Work On
+
+- **Software & App Development** — custom software, Flutter, and React Native
+- **Web & E-commerce** — WordPress, Shopify, and custom web solutions
+- **AI & Automation** — AI chatbots, workflow automation, and business process improvement
+- **AI & Data Systems** — machine learning and deep learning solutions
+- **Cloud & Infrastructure** — practical, scalable technology foundations
+
+## Technologies & Tools
+
+**App Development:** Flutter · React Native  
+**Web & E-commerce:** WordPress · Shopify  
+**Automation:** n8n · Make · Zapier  
+**AI Chatbots:** Voiceflow · Chatbase  
+**AI & Data:** Machine Learning · Deep Learning
+
+## About UBPMAX
+
+[UBPMAX](https://ubpmax.com) is a technology company focused on software development, AI and automation, web and mobile applications, and custom digital solutions for businesses.
 
 🌐 **Website:** [ubpmax.com](https://ubpmax.com)
 
-## 💡 What I Work On
+## Connect
 
-- Building scalable web and mobile applications
-- Designing AI-powered tools and automation workflows
-- Developing custom software for startups and businesses
-- Turning complex requirements into practical digital solutions
-
-## 🛠️ Core Areas
-
-```text
-Web Development       Mobile Development       Custom Software
-AI Solutions          Automation               Product Development
-```
-
-## 🤝 Connect
-
-- Company: [UBPMAX](https://ubpmax.com)
-- GitHub: [@abdurrahmanbuilds](https://github.com/abdurrahmanbuilds)
+- **Company:** [UBPMAX](https://ubpmax.com)
+- **GitHub:** [@abdurrahmanbuilds](https://github.com/abdurrahmanbuilds)
 
 ---
 
-Building better software. Creating practical solutions. Growing through technology.
+*Building useful technology. Solving real problems. Growing through continuous learning.*
